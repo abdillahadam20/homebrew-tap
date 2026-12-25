@@ -1,6 +1,6 @@
 cask "prune" do
-  version "0.3.1"
-  sha256 "5dfd00b0bb81b076a33ff3b8fc043083ba2b5772dc1bf67c364ceb374bcc9330"
+  version "0.4.0"
+  sha256 "e51cd0767e1898eab350174e7c139ef09e6cd56a51f027574b1822bf8bf62f24"
 
   url "https://github.com/abdillahadam20/Prune/releases/download/v#{version}/Prune.dmg"
   name "Prune"
